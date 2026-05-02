@@ -1,0 +1,27 @@
+{
+  "name": "e-voting-osis-2026",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "^0.263.1",
+    "framer-motion": "^10.16.4",
+    "sweetalert2": "^11.7.32",
+    "react-hot-toast": "^2.4.1",
+    "recharts": "^2.8.0",
+    "@supabase/supabase-js": "^2.38.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest"
+  }
+}
